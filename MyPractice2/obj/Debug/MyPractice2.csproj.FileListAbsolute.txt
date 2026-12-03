@@ -1,0 +1,14 @@
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\bin\Debug\MyPractice.mdf
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\bin\Debug\MyPractice_log.ldf
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\bin\Debug\MyPractice2.exe.config
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\bin\Debug\MyPractice2.exe
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\bin\Debug\MyPractice2.pdb
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.csproj.AssemblyReference.cache
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.Form1.resources
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.Properties.Resources.resources
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.csproj.GenerateResource.cache
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.csproj.CoreCompileInputs.cache
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.exe
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.pdb
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.Form3.resources
+C:\Users\minga\source\repos\MyPractice2\MyPractice2\obj\Debug\MyPractice2.Form2.resources

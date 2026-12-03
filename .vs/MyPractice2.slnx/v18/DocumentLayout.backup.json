@@ -3,8 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\minga\\source\\repos\\MyPractice2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|c:\\users\\minga\\source\\repos\\mypractice2\\mypractice2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|C:\\Users\\minga\\source\\repos\\MyPractice2\\mypractice2\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|solutionrelative:mypractice2\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|C:\\Users\\minga\\source\\repos\\MyPractice2\\mypractice2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|solutionrelative:mypractice2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|C:\\Users\\minga\\source\\repos\\MyPractice2\\mypractice2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|solutionrelative:mypractice2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|c:\\users\\minga\\source\\repos\\mypractice2\\mypractice2\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|solutionrelative:mypractice2\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MINGA_SOURCE_REPOS_MYPRACTICE2_MYPRACTICE2_MYPRACTICE.MDF/True/SqlTable/dbo.Reviews.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}",
+      "UntitledItemName": "dbo.Reviews [\u0414\u0430\u043D\u043D\u044B\u0435]"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\minga\\AppData\\Local\\Temp\\~vstcysozgk.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "UntitledItemName": "SQLQuery1.sql"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|c:\\users\\minga\\source\\repos\\mypractice2\\mypractice2\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD388FEC-4EF2-4BFE-89E9-24119A952F21}|MyPractice2\\MyPractice2.csproj|solutionrelative:mypractice2\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\minga\\AppData\\Local\\Temp\\~vstcysozgk.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "UntitledItemName": "SQLQuery1.sql"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\minga\\AppData\\Local\\Temp\\~vstcysozgk.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame",
+      "UntitledItemName": "SQLQuery1.sql"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +46,25 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Form1.cs",
+              "RelativeDocumentMoniker": "MyPractice2\\Form1.cs",
+              "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Form1.cs",
+              "RelativeToolTip": "MyPractice2\\Form1.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:12:31.779Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Form1.cs",
               "RelativeDocumentMoniker": "MyPractice2\\Form1.cs",
@@ -30,8 +76,67 @@
               "OwnerCaption": "%2"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Form3.cs",
+              "RelativeDocumentMoniker": "MyPractice2\\Form3.cs",
+              "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MyPractice2\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:56:01.771Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Form2.cs",
+              "RelativeDocumentMoniker": "MyPractice2\\Form2.cs",
+              "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "MyPractice2\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:39:03.058Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\minga\\AppData\\Local\\Temp\\~vstcysozgk.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\~vstcysozgk.sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-02T19:33:04.033Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2 "
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.Reviews [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MINGA_SOURCE_REPOS_MYPRACTICE2_MYPRACTICE2_MYPRACTICE.MDF/True/SqlTable/dbo.Reviews.sql",
+              "ToolTip": "dbo.Reviews [\u0414\u0430\u043D\u043D\u044B\u0435]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-02T19:35:48.996Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Review.cs",
+              "RelativeDocumentMoniker": "MyPractice2\\Review.cs",
+              "ToolTip": "C:\\Users\\minga\\source\\repos\\MyPractice2\\MyPractice2\\Review.cs",
+              "RelativeToolTip": "MyPractice2\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:51:02.107Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
